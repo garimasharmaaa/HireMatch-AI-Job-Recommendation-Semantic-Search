@@ -1,0 +1,242 @@
+[
+ {
+  "category": "data_science",
+  "title": "Data Scientist",
+  "company": "Finlytics",
+  "location": "Bangalore",
+  "salary_min": 1800000,
+  "salary_max": 2800000,
+  "description": "Build predictive models for credit risk using Python, pandas and scikit-learn. Run A/B testing and statistical analysis, and present insights to product teams.",
+  "skills": []
+ },
+ {
+  "category": "data_science",
+  "title": "Senior Data Scientist",
+  "company": "RetailIQ",
+  "location": "Remote",
+  "salary_min": 2500000,
+  "salary_max": 3800000,
+  "description": "Lead experimentation and forecasting for demand planning. Strong statistics, hypothesis testing, SQL and machine learning with Python required.",
+  "skills": []
+ },
+ {
+  "category": "data_science",
+  "title": "Applied Scientist",
+  "company": "ShopSphere",
+  "location": "Hyderabad",
+  "salary_min": 2200000,
+  "salary_max": 3500000,
+  "description": "Develop recommendation and ranking models. Work with PyTorch, feature engineering and large-scale data using Spark.",
+  "skills": []
+ },
+ {
+  "category": "data_science",
+  "title": "Junior Data Scientist",
+  "company": "HealthGrid",
+  "location": "Delhi",
+  "salary_min": 900000,
+  "salary_max": 1500000,
+  "description": "Support clinical analytics with Python, pandas and visualisation. Learn model evaluation and statistical testing on patient data.",
+  "skills": []
+ },
+ {
+  "category": "backend",
+  "title": "Backend Engineer",
+  "company": "PayNest",
+  "location": "Bangalore",
+  "salary_min": 1800000,
+  "salary_max": 3000000,
+  "description": "Design scalable REST APIs and microservices with Python and FastAPI. Work with PostgreSQL, Redis and Docker in a CI/CD environment.",
+  "skills": []
+ },
+ {
+  "category": "backend",
+  "title": "Java Backend Developer",
+  "company": "BankOne",
+  "location": "Mumbai",
+  "salary_min": 1500000,
+  "salary_max": 2600000,
+  "description": "Build transaction services using Java and Spring Boot, Kafka and MySQL. Focus on system design and reliability.",
+  "skills": []
+ },
+ {
+  "category": "backend",
+  "title": "Software Engineer - Platform",
+  "company": "CloudCart",
+  "location": "Remote",
+  "salary_min": 2000000,
+  "salary_max": 3200000,
+  "description": "Develop server-side services in Go and Node.js with GraphQL and PostgreSQL. Write automated tests and own services end to end.",
+  "skills": []
+ },
+ {
+  "category": "backend",
+  "title": "API Developer",
+  "company": "Tradely",
+  "location": "Delhi",
+  "salary_min": 1000000,
+  "salary_max": 1800000,
+  "description": "Create and maintain RESTful APIs using Django, PostgreSQL and Redis. Collaborate with frontend teams and write unit tests.",
+  "skills": []
+ },
+ {
+  "category": "frontend",
+  "title": "Frontend Engineer",
+  "company": "PixelWorks",
+  "location": "Pune",
+  "salary_min": 1400000,
+  "salary_max": 2400000,
+  "description": "Build responsive single-page apps with React, TypeScript, HTML and CSS. Care about accessibility and performance.",
+  "skills": []
+ },
+ {
+  "category": "frontend",
+  "title": "UI Developer",
+  "company": "Designly",
+  "location": "Remote",
+  "salary_min": 1200000,
+  "salary_max": 2200000,
+  "description": "Turn Figma designs into polished interfaces using Vue, Tailwind and JavaScript. Work closely with designers.",
+  "skills": []
+ },
+ {
+  "category": "frontend",
+  "title": "Full Stack Developer",
+  "company": "LaunchPad",
+  "location": "Delhi",
+  "salary_min": 1300000,
+  "salary_max": 2300000,
+  "description": "Ship features across React and Next.js frontends and Node.js backends with MongoDB. Agile team, fast iteration.",
+  "skills": []
+ },
+ {
+  "category": "frontend",
+  "title": "Web Developer",
+  "company": "MediaHive",
+  "location": "Chennai",
+  "salary_min": 800000,
+  "salary_max": 1400000,
+  "description": "Develop and maintain marketing websites with HTML, CSS, JavaScript and Angular. Ensure cross-browser compatibility.",
+  "skills": []
+ },
+ {
+  "category": "devops",
+  "title": "DevOps Engineer",
+  "company": "InfraOps",
+  "location": "Bangalore",
+  "salary_min": 1800000,
+  "salary_max": 3000000,
+  "description": "Automate infrastructure with Terraform and Ansible on AWS. Manage Kubernetes clusters, CI/CD pipelines and monitoring with Prometheus and Grafana.",
+  "skills": []
+ },
+ {
+  "category": "devops",
+  "title": "Site Reliability Engineer",
+  "company": "StreamLine",
+  "location": "Remote",
+  "salary_min": 2400000,
+  "salary_max": 3800000,
+  "description": "Keep large-scale systems reliable. Linux, Kubernetes, observability, incident response and Python automation.",
+  "skills": []
+ },
+ {
+  "category": "devops",
+  "title": "Cloud Engineer",
+  "company": "NimbusTech",
+  "location": "Gurgaon",
+  "salary_min": 1600000,
+  "salary_max": 2700000,
+  "description": "Design and secure cloud environments on Azure and GCP. Docker, Kubernetes and infrastructure as code experience needed.",
+  "skills": []
+ },
+ {
+  "category": "devops",
+  "title": "Release Engineer",
+  "company": "ShipFast",
+  "location": "Hyderabad",
+  "salary_min": 1200000,
+  "salary_max": 2000000,
+  "description": "Own build and deployment tooling with Jenkins, GitHub Actions, Docker and bash scripting.",
+  "skills": []
+ },
+ {
+  "category": "ml_engineer",
+  "title": "Machine Learning Engineer",
+  "company": "VisionAI",
+  "location": "Bangalore",
+  "salary_min": 2200000,
+  "salary_max": 3600000,
+  "description": "Productionise deep learning models with PyTorch and MLOps tooling like MLflow. Deploy with Docker and Kubernetes on AWS.",
+  "skills": []
+ },
+ {
+  "category": "ml_engineer",
+  "title": "LLM Engineer",
+  "company": "PromptLabs",
+  "location": "Remote",
+  "salary_min": 2600000,
+  "salary_max": 4200000,
+  "description": "Build RAG applications with LLMs, LangChain and vector databases like FAISS. Evaluate retrieval quality and ship FastAPI services.",
+  "skills": []
+ },
+ {
+  "category": "ml_engineer",
+  "title": "NLP Engineer",
+  "company": "LexiAI",
+  "location": "Delhi",
+  "salary_min": 2000000,
+  "salary_max": 3300000,
+  "description": "Develop NLP pipelines using Hugging Face transformers for classification and entity extraction. Python and PyTorch.",
+  "skills": []
+ },
+ {
+  "category": "ml_engineer",
+  "title": "Computer Vision Engineer",
+  "company": "RoboSight",
+  "location": "Pune",
+  "salary_min": 2100000,
+  "salary_max": 3400000,
+  "description": "Train and deploy computer vision models with OpenCV, TensorFlow and PyTorch for robotics applications.",
+  "skills": []
+ },
+ {
+  "category": "data_analyst",
+  "title": "Data Analyst",
+  "company": "MarketMind",
+  "location": "Delhi",
+  "salary_min": 800000,
+  "salary_max": 1400000,
+  "description": "Analyse business data using SQL and Excel, build dashboards in Tableau and Power BI, and report KPIs to stakeholders.",
+  "skills": []
+ },
+ {
+  "category": "data_analyst",
+  "title": "Business Intelligence Analyst",
+  "company": "OmniCorp",
+  "location": "Mumbai",
+  "salary_min": 1000000,
+  "salary_max": 1700000,
+  "description": "Develop reporting and data visualisation in Power BI. Strong SQL, data modeling and communication skills.",
+  "skills": []
+ },
+ {
+  "category": "data_analyst",
+  "title": "Analytics Engineer",
+  "company": "DataBridge",
+  "location": "Remote",
+  "salary_min": 1500000,
+  "salary_max": 2500000,
+  "description": "Transform raw data into clean models with dbt and SQL on Snowflake. Build ETL pipelines orchestrated by Airflow.",
+  "skills": []
+ },
+ {
+  "category": "data_analyst",
+  "title": "Product Analyst",
+  "company": "AppNest",
+  "location": "Bangalore",
+  "salary_min": 1200000,
+  "salary_max": 2000000,
+  "description": "Measure product usage with SQL and Python, design A/B testing and funnel analysis, and build dashboards.",
+  "skills": []
+ }
+]

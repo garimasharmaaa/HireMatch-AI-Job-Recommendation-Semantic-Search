@@ -1,0 +1,8 @@
+[
+ {"query": "someone who builds models to predict customer behaviour and runs experiments", "category": "data_science"},
+ {"query": "I want to design server software that handles payments and exposes web services", "category": "backend"},
+ {"query": "craft the visual part of websites users interact with in the browser", "category": "frontend"},
+ {"query": "keep production systems running, automate deployments and servers", "category": "devops"},
+ {"query": "ship chatbots and text understanding systems powered by large language models", "category": "ml_engineer"},
+ {"query": "turn company numbers into charts and reports for managers", "category": "data_analyst"}
+]
